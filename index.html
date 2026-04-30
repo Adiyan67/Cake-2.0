@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saniyaser Cake | Best Vibes & Bakes</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for that modern look -->
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Saniyaser Cake</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#flavors">The Menu</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#order" class="cta-btn">Order Now</a></li>
+        </ul>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>Cakes that hit <span class="highlight">different.</span></h1>
+            <p>No cap, just the best ingredients and immaculate vibes. Freshly baked for your main character moments.</p>
+            <a href="#flavors" class="main-btn">See the Flavors</a>
+        </div>
+    </header>
+
+    <section id="flavors" class="menu-section">
+        <h2>The Lineup</h2>
+        <div class="flavor-grid">
+            <div class="card">
+                <div class="card-img" style="background-color: #ffd1dc;"></div>
+                <h3>Nains Special</h3>
+                <p>A total crowd favorite. It’s sweet, it’s aesthetic, and it’s basically a hug in cake form.</p>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-color: #2c3e50;"></div>
+                <h3>Samiul Midnight</h3>
+                <p>For the dark chocolate lovers. Intense, rich, and perfect for those 2 AM cravings.</p>
+            </div>
+            <div class="card">
+                <div class="card-img" style="background-color: #f9f1d0;"></div>
+                <h3>Afnan Vanilla Boy</h3>
+                <p>Classic but never boring. Light, airy, and honestly? Iconic.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="order" class="contact">
+        <div class="contact-container">
+            <h2>Slide into our DMs (or just order here)</h2>
+            <form id="bakeryForm">
+                <input type="text" placeholder="Your Name" required>
+                <select id="flavorChoice">
+                    <option value="nain">Nains Special</option>
+                    <option value="samiul">Samiul Midnight</option>
+                    <option value="afnan">Afnan Vanilla Boy</option>
+                </select>
+                <button type="submit" class="submit-btn">Send Order</button>
+            </form>
+            <p id="formStatus"></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Saniyaser Cake. Stay Sweet.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
